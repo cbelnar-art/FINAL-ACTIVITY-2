@@ -1,0 +1,53 @@
+<?php
+echo "Name: Juan Dela Cruz <br>";
+print "Course: BSIT";
+?>
+<?php
+echo "Welcome!<br>";
+echo "This is PHP.<br>";
+echo "Enjoy coding!";
+?>
+<?php
+$name = "Maria";
+$age = 20;
+
+echo "Name: " . $name . "<br>";
+echo "Age: " . $age;
+?>
+<?php
+$name = "Ana";
+$age = 18;
+
+echo $age;
+?>
+<?php
+$a = 10;
+$b = 3;
+
+echo "Addition: " . ($a + $b) . "<br>";
+echo "Subtraction: " . ($a - $b) . "<br>";
+echo "Multiplication: " . ($a * $b) . "<br>";
+echo "Division: " . ($a / $b);
+?>
+<?php
+$x = 5;
+$x += 3;
+
+echo $x;
+?>
+<?php
+$a = 10;
+$b = 5;
+
+var_dump($a > $b);
+var_dump($a == $b);
+?>
+<?php
+$num1 = 8;
+$num2 = 4;
+
+echo "Sum: " . ($num1 + $num2) . "<br>";
+echo "Difference: " . ($num1 - $num2) . "<br>";
+echo "Product: " . ($num1 * $num2) . "<br>";
+echo "Quotient: " . ($num1 / $num2);
+?>
